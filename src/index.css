@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-primary: #1A2634;
+  --color-secondary: #5E8C61;
+  --color-status-done: #5E8C61;
+  --color-status-partial: #D4A373;
+  --color-status-none: #A65D5D;
+  --color-accent-blue: #8E9AAF;
+  --color-surface: #F7F9FB;
+  --color-surface-container: #D0D5DD;
+  --color-surface-container-low: #F2F4F6;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-on-surface: #1A2634;
+  --color-on-surface-variant: #78849B;
+  --color-outline-variant: #E0E4E9;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+/* Custom scrollbar for architectural feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-on-surface-variant/20 rounded-full hover:bg-on-surface-variant/40 transition-colors;
+}
